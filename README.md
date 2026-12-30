@@ -50,6 +50,20 @@ I'm Deepak, a developer passionate about building modern web applications and ex
 - Prompt Engineering
 - AI-powered Application Development
 
+### 🧰 AI Tools I Use
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge" alt="Codex" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Grok-111111?style=for-the-badge" alt="Grok" />
+  <img src="https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
+  <img src="https://img.shields.io/badge/Meta%20AI-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta AI" />
+</p>
+
 ### ☁️ DevOps & Cloud
 
 <p align="left">
