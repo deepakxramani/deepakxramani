@@ -1,91 +1,125 @@
-<h2 align="center">
- <abc>
-  <br>Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30"><br>
-  <br> I'm Deepak Ramani, Full Stack Developer :computer:<br>
-  <br>
-    <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="500">
- </abc>
-</h2> 
-
-## 🥷 About Me
-
-I'm a passionate Full Stack Developer specializing in the MERN stack (MongoDB, Express.js, React, Node.js). I thrive on building responsive, user-friendly web applications that solve real-world problems. I'm always eager to learn new technologies and improve my skills.
-
-## 🔧 Frontend Technologies
-
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-
-## 🔧 Backend Technologies
-
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JSON](https://img.shields.io/badge/-JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST%20API-FF6C37?style=for-the-badge&logo=restful-api&logoColor=white)
 
 
-## 🔧 Other Tools & Technologies
+\<h1 align="center">Hey there! 👋 I'm Deepak Ramani\</h1>
 
+\<h3 align="center">Full Stack Developer | AI Engineer in Progress | Building Things for the Web 🤖\</h3>
 
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MaterialUI](https://img.shields.io/badge/-Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![npm](https://img.shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Applications;Exploring+AI+Engineering;Learning+System+Design+%26+Scalability;Turning+Ideas+Into+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Building+Full+Stack+Applications;Exploring+AI+Engineering;Learning+System+Design+%26+Scalability;Turning+Ideas+Into+Products)" alt="Typing SVG" /> \</p>
 
+---
 
+## 🧑‍💻 About Me
 
+I'm Deepak, a developer passionate about building modern web applications and exploring the intersection of **Full Stack Development and Artificial Intelligence**.
 
-## 🌱 Currently Learning
+- 💻 Experienced with the MERN stack and modern JavaScript ecosystems.
+- 🤖 Exploring AI integration, LLMs and AI-powered applications.
+- 🏗️ Interested in scalable backend architectures, system design and application security.
+- 🌱 Currently strengthening my TypeScript, NestJS, AI and software engineering fundamentals.
+- 🎯 Working towards becoming a Full Stack + AI Engineer.
+- ⚡ I believe in learning by building, breaking and improving.
 
-- Advanced React patterns
-- TypeScript
-- CI/CD with Jenkins and GitHub Actions
+---
 
-## 📈 GitHub Stats
+## 🛠️ Tech Stack
 
- <div align="center" style="display: inline-flex;">
-  
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=deepakxramani&show_icons=true&locale=en&layout=compact" alt="deepakxramani" /></p>
+### Frontend Development
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=deepakxramani&show_icons=true&locale=en" alt="deepakxramani" /></p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,scss,materialui](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,scss,materialui)" />
+\</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=deepakxramani&" alt="deepakxramani" /></p>
+### Backend Development
 
-</div>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase,graphql](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase,graphql)" />
+\</p>
 
-   
-</div>
+### AI & Machine Learning
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\</p>
+
+- Generative AI
+- LLM API Integration
+- Prompt Engineering
+- AI-powered Application Development
+
+### DevOps & Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,postman,vercel,netlify,vscode](https://skillicons.dev/icons?i=git,github,docker,aws,postman,vercel,netlify,vscode)" />
+\</p>
+
+---
+
+## 🚀 Currently Learning & Exploring
+
+- Advanced JavaScript & TypeScript
+- NestJS and Backend Architecture
+- Data Structures & Algorithms
+- System Design and Scalability
+- AI Engineering and LLM Integration
+- Authentication, Authorization & Application Security
+- Testing and CI/CD Pipelines
+- Cloud Infrastructure and Deployment
+
+---
+
+## 📌 What I'm Building
+
+I'm focused on building practical projects that combine full-stack engineering with AI.
+
+Some areas I'm exploring:
+
+- AI-powered productivity tools
+- Intelligent web applications
+- AI-driven interview and resume platforms
+- Scalable REST APIs
+- Automation and developer tools
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=deepakxramani&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=deepakxramani\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=deepakxramani&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=deepakxramani\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepakxramani/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/deepakxramani)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/deepakxramani)
-<a href="https://deepak-ramani-portfolio.vercel.app/" target="_blank">
-<image src="https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=google-chrome&logoColor=white" />
-</a>
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:deepakramani65@gmail.com)
+\<p align="left">
+\<a href="[https://www.linkedin.com/in/deepakxramani/](https://www.linkedin.com/in/deepakxramani/)" target="\_blank">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+\</a>
+\<a href="[https://twitter.com/deepakxramani](https://twitter.com/deepakxramani)" target="\_blank">
+\<img src="[https://img.shields.io/badge/Twitter-Follow-black?style=for-the-badge&logo=x](https://img.shields.io/badge/Twitter-Follow-black?style=for-the-badge\&logo=x)" />
+\</a>
+\<a href="[https://instagram.com/deepakxramani](https://instagram.com/deepakxramani)" target="\_blank">
+\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+\</a>
+\<a href="[https://deepak-ramani-portfolio.vercel.app/](https://deepak-ramani-portfolio.vercel.app/)" target="\_blank">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=google-chrome](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge\&logo=google-chrome)" />
+\</a>
+\<a href="mailto\:deepakramani65\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\</p>
 
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&width=400&section=footer"/>
-</p> 
+\<p align="center">
+&#x20; \<i>"Build things that matter. Keep learning. Stay curious."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" />
+\</p>
