@@ -2,9 +2,15 @@
 
 \<h1 align="center">Hey there! 👋 I'm Deepak Ramani\</h1>
 
-\<h3 align="center">Full Stack Developer | AI Engineer in Progress | Building Things for the Web 🤖\</h3>
+\<h3 align="center">Full Stack Developer | AI Engineer in Progress 🤖\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Applications;Exploring+AI+Engineering;Learning+System+Design+%26+Scalability;Turning+Ideas+Into+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Building+Full+Stack+Applications;Exploring+AI+Engineering;Learning+System+Design+%26+Scalability;Turning+Ideas+Into+Products)" alt="Typing SVG" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Applications;Exploring+AI+Engineering;Learning+System+Design;Turning+Ideas+Into+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Building+Full+Stack+Applications;Exploring+AI+Engineering;Learning+System+Design;Turning+Ideas+Into+Products)" alt="Typing SVG" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=blur&height=150&color=0:0F2027,50:203A43,100:2C5364&text=Code.%20Create.%20Evolve.&fontColor=FFFFFF&fontSize=35&animation=fadeIn](https://capsule-render.vercel.app/api?type=blur\&height=150\&color=0:0F2027,50:203A43,100:2C5364\&text=Code.%20Create.%20Evolve.\&fontColor=FFFFFF\&fontSize=35\&animation=fadeIn)" />
+\</p>
 
 ---
 
@@ -12,33 +18,33 @@
 
 I'm Deepak, a developer passionate about building modern web applications and exploring the intersection of **Full Stack Development and Artificial Intelligence**.
 
-- 💻 Experienced with the MERN stack and modern JavaScript ecosystems.
-- 🤖 Exploring AI integration, LLMs and AI-powered applications.
-- 🏗️ Interested in scalable backend architectures, system design and application security.
-- 🌱 Currently strengthening my TypeScript, NestJS, AI and software engineering fundamentals.
+- 💻 Full Stack Developer with experience in the MERN ecosystem.
+- 🤖 Exploring AI, LLMs and Generative AI.
+- 🏗️ Interested in scalable backend architectures and system design.
+- 🔐 Learning application security, testing and performance optimization.
+- 🌱 Currently strengthening my TypeScript, NestJS and AI engineering skills.
 - 🎯 Working towards becoming a Full Stack + AI Engineer.
-- ⚡ I believe in learning by building, breaking and improving.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-### Frontend Development
+### 💻 Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,scss,materialui](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,scss,materialui)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,sass,materialui,bootstrap&perline=5](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,sass,materialui,bootstrap\&perline=5)" />
 \</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase,graphql](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase,graphql)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase,graphql&perline=5](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase,graphql\&perline=5)" />
 \</p>
 
-### AI & Machine Learning
+### 🤖 AI & Machine Learning
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python&perline=5](https://skillicons.dev/icons?i=python\&perline=5)" />
 \</p>
 
 - Generative AI
@@ -46,10 +52,16 @@ I'm Deepak, a developer passionate about building modern web applications and ex
 - Prompt Engineering
 - AI-powered Application Development
 
-### DevOps & Tools
+### ☁️ DevOps & Cloud
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,postman,vercel,netlify,vscode](https://skillicons.dev/icons?i=git,github,docker,aws,postman,vercel,netlify,vscode)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,vercel,netlify&perline=5](https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,vercel,netlify\&perline=5)" />
+\</p>
+
+### 🔧 Development Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,postman,npm,figma&perline=5](https://skillicons.dev/icons?i=vscode,postman,npm,figma\&perline=5)" />
 \</p>
 
 ---
@@ -57,35 +69,34 @@ I'm Deepak, a developer passionate about building modern web applications and ex
 ## 🚀 Currently Learning & Exploring
 
 - Advanced JavaScript & TypeScript
-- NestJS and Backend Architecture
 - Data Structures & Algorithms
+- NestJS and Backend Architecture
 - System Design and Scalability
 - AI Engineering and LLM Integration
-- Authentication, Authorization & Application Security
-- Testing and CI/CD Pipelines
-- Cloud Infrastructure and Deployment
+- Authentication & Authorization
+- Application Security and Testing
+- Docker, AWS and CI/CD Pipelines
 
 ---
 
-## 📌 What I'm Building
+## 💡 What I'm Building
 
 I'm focused on building practical projects that combine full-stack engineering with AI.
 
-Some areas I'm exploring:
-
-- AI-powered productivity tools
-- Intelligent web applications
-- AI-driven interview and resume platforms
-- Scalable REST APIs
-- Automation and developer tools
+- 🤖 AI-powered productivity applications
+- 🧠 AI Resume & Interview Assistant
+- 🌐 Scalable Full Stack Applications
+- ⚡ Intelligent developer tools
+- 🔗 AI-integrated REST APIs
+- 🔐 Secure and maintainable backend systems
 
 ---
 
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=deepakxramani&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=deepakxramani\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=deepakxramani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=deepakxramani\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 \<p align="center">
@@ -94,32 +105,20 @@ Some areas I'm exploring:
 
 ---
 
-## 🤝 Let's Connect
+## 🐍 Contribution Activity
 
-\<p align="left">
-\<a href="[https://www.linkedin.com/in/deepakxramani/](https://www.linkedin.com/in/deepakxramani/)" target="\_blank">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-\</a>
-\<a href="[https://twitter.com/deepakxramani](https://twitter.com/deepakxramani)" target="\_blank">
-\<img src="[https://img.shields.io/badge/Twitter-Follow-black?style=for-the-badge&logo=x](https://img.shields.io/badge/Twitter-Follow-black?style=for-the-badge\&logo=x)" />
-\</a>
-\<a href="[https://instagram.com/deepakxramani](https://instagram.com/deepakxramani)" target="\_blank">
-\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-\</a>
-\<a href="[https://deepak-ramani-portfolio.vercel.app/](https://deepak-ramani-portfolio.vercel.app/)" target="\_blank">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=google-chrome](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge\&logo=google-chrome)" />
-\</a>
-\<a href="mailto\:deepakramani65\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/deepakxramani/deepakxramani/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/deepakxramani/deepakxramani/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
 \</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Build things that matter. Keep learning. Stay curious."\</i>
-\</p>
+## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" />
-\</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/deepakxramani/](https://www.linkedin.com/in/deepakxramani/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://twitter.com/deepakxramani](https://twitter.com/deepakxramani)">     \<img src="[https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/deepakxramani](https://instagram.com/deepakxramani)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://deepak-ramani-portfolio.vercel.app/](https://deepak-ramani-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />   \</a>   \<a href="mailto\:deepakramani65\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>"Build things that matter. Keep learning. Stay curious."\</i> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" /> \</p>
