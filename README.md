@@ -107,8 +107,8 @@ I'm focused on building practical projects that combine full-stack engineering w
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deepakxramani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakxramani&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/deepakxramani/deepakxramani/output/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/deepakxramani/deepakxramani/output/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
